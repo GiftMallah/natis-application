@@ -1,0 +1,87 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e6f0f3;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    width: 100vw;
+}
+
+.container {
+    height: 100vh;
+    width: 100vw;
+    background-color: white;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+h1 {
+    color: #0a5d73;
+    margin-bottom: 30px;
+}
+
+.content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 0 20px;
+}
+
+.powered-by {
+    text-align: center;
+    flex: 1;
+}
+
+.logo {
+    width: 150px;
+    height: auto;
+    margin: 10px 0;
+}
+
+.motto {
+    font-style: italic;
+    color: #444;
+    margin-top: 10px;
+}
+
+.language-box {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    flex: 1;
+    max-width: 300px;
+    padding-left: 40px;
+}
+
+.language-box label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #0a5d73;
+}
+
+.language-box select {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.language-box button {
+    width: 100%;
+    padding: 10px;
+    background-color: #0a5d73;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.language-box button:hover {
+    background-color: #097492;
+}
